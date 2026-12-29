@@ -3,10 +3,7 @@ import java.util.Arrays;
 /*
  * LeetCode Daily Question - 29 December 2026
  * 3530. Maximum Profit from Valid Topological Order in DAG (Hard)
- * Editorial: https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/editorial/
  *
- * AI-generated study solution. Solve the question yourself first, then use
- * this file to verify your approach and answer.
  *
  * Question summary (in my own words):
  * You are given a directed acyclic graph with n nodes labelled 0 to n - 1.
@@ -54,10 +51,7 @@ import java.util.Arrays;
  * Time complexity:  O(n * 2^n)
  * Space complexity: O(2^n)
  *
- * Note for LeetCode: this whole file can be pasted into the LeetCode
- * editor. It contains only the import, these comments, and class Solution.
- * For running locally in IntelliJ IDEA, use the separate standalone file:
- * MaximumProfitFromValidTopologicalOrderInDAGMain.java
+ 
  */
 class Solution {
 
